@@ -5,7 +5,19 @@
 FREETZ_HAVE_DOT_CONFIG=y
 
 #
-# Freetz revision  -----------------------------------------
+# News 2026-11-29 ------------------------------------------
+#
+
+#
+#  Read about login method change and new default password
+#
+
+#
+#  https://freetz-ng.github.io/freetz-ng/NEWS/#2026-11-29
+#
+
+#
+# Freetz revision ------------------------------------------
 #
 
 #
@@ -297,6 +309,7 @@ FREETZ_PACKAGE_CURL_SELECT_CA_BUNDLE=y
 # FREETZ_PACKAGE_CURL_SELECT_SFTP is not set
 # FREETZ_PACKAGE_CURL_SELECT_ZLIB is not set
 # FREETZ_PACKAGE_CURL_STATIC is not set
+FREETZ_PACKAGE_CURL_REMOVE_WEBIF=y
 # FREETZ_PACKAGE_CURLFTPFS is not set
 # end of C
 
@@ -701,6 +714,7 @@ FREETZ_PACKAGE_WGET_OPENSSL=y
 # FREETZ_PACKAGE_WGET_GNUTLS is not set
 FREETZ_PACKAGE_WGET_CA_BUNDLE=y
 # FREETZ_PACKAGE_WGET_STATIC is not set
+FREETZ_PACKAGE_WGET_REMOVE_WEBIF=y
 FREETZ_WGET=y
 # FREETZ_PACKAGE_WHOIS is not set
 
@@ -3009,6 +3023,7 @@ FREETZ_TOOLS_KCONFIG_THEME_DARK=y
 # Build system options
 #
 # FREETZ_ANCIENT_SYSTEM is not set
+# FREETZ_MENUCONFIG_NEWS261129 is not set
 FREETZ_MENUCONFIG_REVISION=y
 # FREETZ_VERBOSITY_FWMOD_0 is not set
 # FREETZ_VERBOSITY_FWMOD_1 is not set
