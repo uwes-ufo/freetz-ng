@@ -90,6 +90,7 @@ Latest changes
     * 5690 XGS 8.51 - 5.4.302
     * 6000     8.51 - 5.4.213
     * 6670     8.51 - 5.15.215
+    * 6860     8.51 - 5.4.213
     * 7510     8.51 - 5.4.213
     * 7530 ax  8.50 - 4.19.183
     * 7590     8.51 - 4.9.337
@@ -149,6 +150,7 @@ Latest changes
 >>>>>>> b72e644188c2aa0d18c0e76faf65bd0394263fa0
     * rpcbind 1.3.1
     * rsync 3.4.1/3.5.2
+    * Screen 4.9.1/5.0.3
     * ser2net 3.5.4/4.6.8
     * sispmctl 4.12
     * strace 4.9/5.0/7.3
@@ -170,7 +172,7 @@ Latest changes
     * FreeType 2.15.0
     * fribidi 1.0.18
     * gensio 3.0.4
-    * GLib2 2.32.4/2.90.1
+    * GLib2 2.32.4/2.90.2
     * harfbuzz 15.2.0
     * libconfuse 3.4
     * libffi 3.8.2
