@@ -68,7 +68,7 @@ Latest changes
     * Version 08.50+
 
   - Build system:
-    * ccache 4.14.3
+    * ccache 4.14.4
 
   - Host tools:
     * ca-bundle 2026-11-05
@@ -175,6 +175,7 @@ Latest changes
     * GLib2 2.32.4/2.90.2
     * harfbuzz 15.2.0
     * libconfuse 3.4
+    * libdeflate 1.27
     * libffi 3.8.2
     * libgcrypt 1.12.4
     * libgpg-error 1.61
