@@ -75,6 +75,7 @@ Latest changes
     * cmake 4.4.5
     * gawk 5.4.2
     * kconfig 7.3
+    * lzma2 5.8.5
     * openssl 3.5.10
     * patchelf 0.14.5/0.19.3
     * python3 3.15.2
@@ -135,7 +136,7 @@ Latest changes
     * Nmap 4.76/5.51/7.993
     * OpenSSH 9.3p2/10.6p2
     * OpenSSL 0.9.8zh/1.0.2u/1.1.1w/3.0.22/3.5.10
-    * OpenVPN 2.4.12/2.5.11/2.6.23/2.7.9
+    * OpenVPN 2.4.12/2.5.11/2.6.23/2.7.10
     * Patchelf 0.19.3
     * PCP/NAT-PMP client 1.0.0
     * PCSC-lite 1.9.5/2.5.3
@@ -158,7 +159,7 @@ Latest changes
     * Subversion 1.9.12/1.15.0
     * tcpdump 4.99.7
     * tmux 3.8
-    * Tor 0.4.8.25/0.4.9.17
+    * Tor 0.4.8.25/0.4.9.18
     * Transmission 3.00/4.1.4
     * Unbound 1.26.2
     * UnRAR 6.1.7/7.3.2
@@ -166,6 +167,7 @@ Latest changes
     * vnStat 1.18/2.14
     * Voicemail-XML parser 1.0
     * Wget 1.21.2/1.25.0
+    * XZ 5.8.5
 
   - Libraries:
     * expat 2.7.5/2.11.0
@@ -176,7 +178,7 @@ Latest changes
     * harfbuzz 15.2.0
     * libconfuse 3.4
     * libdeflate 1.27
-    * libffi 3.8.2
+    * libffi 3.8.3
     * libgcrypt 1.12.4
     * libgpg-error 1.61
     * libpcap 1.11.1
