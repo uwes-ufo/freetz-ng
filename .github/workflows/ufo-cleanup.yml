@@ -1,4 +1,4 @@
-name: Alte Workflow-Runs aufräumen
+name: ufo-cleanup
 
 on:
   workflow_dispatch: # Ermöglicht den manuellen Start über den "Run workflow"-Button
