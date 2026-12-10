@@ -1,9 +1,9 @@
 name: ufo-cleanup
 
 on:
-  workflow_dispatch: # Ermöglicht den manuellen Start über den "Run workflow"-Button
+  workflow_dispatch: 
   schedule:
-    - cron: '0 4 * * 0' # Läuft zusätzlich jeden Sonntag um 04:00 Uhr UTC automatisch
+    - cron: '4 4 4 * *'
 
 permissions:
   actions: write
@@ -12,11 +12,7 @@ jobs:
   cleanup:
     runs-on: ubuntu-24.04
     steps:
-      - name: Alte Runs löschen
-        uses: Mattraks/delete-workflow-runs@v2
+      - uses: Mattraks/delete-workflow-runs@v2
         with:
           token: ${{ github.token }}
           repository: ${{ github.repository }}
-          retain_days: 30        # Löscht alle Runs, die älter als 30 Tage sind
-          keep_minimum_runs: 10  # Behält zur Sicherheit mindestens die letzten 10 Runs
-          delete_run_by_conclusion_pattern: 'all' # Löscht erfolgreiche UND fehlgeschlagene Runs
