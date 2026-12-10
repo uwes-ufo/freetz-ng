@@ -614,16 +614,19 @@ Currently supported devices and firmwares
   * __Fritz!Powerline 1240 AX__
     - 275.07.58 rev114298 {ALL} [MOVE21NL1]
     - 275.08.25 rev133713 {ALL} [Smart24 P2 NL1]
+    - 275.08.51 rev138721 {ALL} [MyFRITZOS P1]
   * __Fritz!Powerline 1260E__
     - 157.07.01 rev63181 {ALL}
     - 157.07.12 rev70670 {ALL} [MESH18 NL2]
     - 157.07.29 rev93269 {ALL} [PSQ19P2NL4]
     - 157.07.58 rev113255 {ALL} [MOVE21NL1]
     - 157.08.25 rev133711 {ALL} [Smart24 P2 NL1]
+    - 157.08.51 rev138811 {ALL} [MyFRITZOS P1]
   * __Fritz!Powerline 1260 v2 (UNTESTED)__
     - 249.07.29 rev93271 {ALL} [PSQ19P2NL4]
     - 249.07.58 rev113256 {ALL} [MOVE21NL1]
     - 249.08.25 rev133712 {ALL} [Smart24 P2 NL1]
+    - 249.08.51 rev138812 {ALL} [MyFRITZOS P1]
 
 ### Fritz!Repeater
 
