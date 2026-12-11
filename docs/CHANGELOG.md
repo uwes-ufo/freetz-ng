@@ -109,7 +109,7 @@ Latest changes
     * Various Fritzos 8.50 related fixes
 
   - Packages:
-    * ACME.sh 3.1.7
+    * ACME.sh 3.1.8
     * Apache2 2.4.72
     * AutoFS 5.0.5/5.2.0
     * axTLS wrapper 2.1.5
@@ -146,12 +146,8 @@ Latest changes
     * PHP 5.6.40/8.2.36/8.3.37/8.4.28/8.5.13/8.6.0
     * Privoxy 4.2.0
     * procps-ng 4.0.7
-<<<<<<< HEAD
-    * Python3 3.15.2
-=======
     * ProxyChains-NG 4.18
-    * Python3 3.14.8
->>>>>>> b72e644188c2aa0d18c0e76faf65bd0394263fa0
+    * Python3 3.15.3
     * rpcbind 1.3.1
     * rsync 3.4.1/3.5.2
     * Screen 4.9.1/5.0.3
