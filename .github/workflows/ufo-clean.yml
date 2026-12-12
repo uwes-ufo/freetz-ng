@@ -25,11 +25,15 @@ jobs:
 
     - run: tools/prerequisites install
 
-    - run: |
-        mkdir dl
-        wget -P dl/ https://www.kernel.org/pub/linux/libs/uclibc/uClibc-locale-030818.tgz
-        wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.3.tar.xz
-        wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.2.tar.xz
+    - run: mkdir -p dl
+
+    - run: wget -P dl/ https://www.kernel.org/pub/linux/libs/uclibc/uClibc-locale-030818.tgz
+
+    - if: matrix.box != '7270'
+      run: wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.3.tar.xz
+
+    - if: matrix.box == '7270'
+      run: wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.2.tar.xz
 
     - run: cp config-${{ matrix.box }} .config
 
