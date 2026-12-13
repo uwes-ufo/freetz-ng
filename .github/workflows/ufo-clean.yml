@@ -28,7 +28,9 @@ jobs:
     - run: mkdir dl
 
     - if: matrix.box != '7270'
-      run: wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.3.tar.xz
+      run: |
+        wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.3.tar.xz
+        wget -P dl/ https://www.kernel.org/pub/linux/libs/uclibc/uClibc-locale-030818.tgz
 
     - if: matrix.box == '7270'
       run: wget -P dl/ https://ftp.gnu.org/gnu/nano/nano-9.2.tar.xz
