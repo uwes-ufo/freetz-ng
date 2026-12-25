@@ -56,7 +56,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
 ### K
 
-  * **[kconfig 7.3](kconfig-host.md)<a id='kconfig-host'></a>**<br>
+  * **[kconfig 7.4](kconfig-host.md)<a id='kconfig-host'></a>**<br>
 
   * **[kmod 34.3](kmod-host.md)<a id='kmod-host'></a>**<br>
 
@@ -76,7 +76,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[make 4.4.1](make-host.md)<a id='make-host'></a>**<br>
 
-  * **[meson 1.12.1](meson-host.md)<a id='meson-host'></a>**<br>
+  * **[meson 1.13.1](meson-host.md)<a id='meson-host'></a>**<br>
 
   * **[mklibs 0.1.46](mklibs-host.md)<a id='mklibs-host'></a>**<br>
 

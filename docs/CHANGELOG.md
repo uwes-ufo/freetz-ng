@@ -74,7 +74,7 @@ Latest changes
     * ca-bundle 2026-11-05
     * cmake 4.5.2
     * gawk 5.4.2
-    * kconfig 7.3
+    * kconfig 7.4
     * lzma2 5.8.5
     * openssl 3.5.10
     * patchelf 0.14.5/0.19.3
@@ -83,17 +83,20 @@ Latest changes
 
   - AVM sources:
     * 600      8.51 - 4.4.271
+    * 1200 AX  8.55 - 5.4.302
     * 1260     8.51 - 4.4.271
     * 1700     8.26 - 5.15.176
     * 2700     8.26 - 5.15.176
     * 3000 AX  8.51 - 5.4.213
     * 3000 AX  8.55 - 5.4.302
     * 4050     8.51 - 5.4.213
+    * 4050     8.55 - 5.4.302
     * 4690     8.51 - 5.4.213
     * 5630     8.50 - 5.4.302
     * 5690 Pro 8.55 - 5.4.302
     * 5690 XGS 8.51 - 5.4.302
     * 6000     8.51 - 5.4.213
+    * 6000     8.55 - 5.4.302
     * 6670     8.51 - 5.15.215
     * 6850 5G  8.51 - 4.4.271
     * 6860     8.51 - 5.4.213
@@ -155,17 +158,19 @@ Latest changes
     * Python3 3.15.3
     * rpcbind 1.3.1
     * rsync 3.4.1/3.5.2
-    * Screen 4.9.1/5.0.3
+    * Screen 4.9.1/5.0.4
     * ser2net 3.5.4/4.6.8
+    * Siproxd 0.8.4
     * sispmctl 4.12
-    * strace 4.9/5.0/7.3
+    * strace 4.9/5.0/7.4
+    * Stunnel 5.83
     * SQLite 3.40.1/3.55.0
     * Subversion 1.9.12/1.15.0
     * tcpdump 4.99.7
     * tmux 3.8a
     * Tor 0.4.8.25/0.4.9.18
     * Transmission 3.00/4.1.5
-    * uMurmur 0.2.20/0.5.3
+    * uMurmur 0.2.20/0.6.0
     * Unbound 1.26.3
     * UnRAR 6.1.7/7.3.2
     * Vim 9.2.1302
@@ -191,9 +196,10 @@ Latest changes
     * libtasn1 4.21.0
     * libyaml 0.2.7
     * libzip 1.12.1
-    * lz4 1.11.1
+    * lz4 1.12.0
     * MbedTLS 2.7.19/2.28.10/3.6.8
     * pcre2 10.50
+    * protobuf-c 1.5.2
     * utf8proc 2.12.0
     * zlib 1.4
 
@@ -225,7 +231,7 @@ Latest changes
     * kconfig 7.2
     * libtool 2.6.2
     * lzma2 5.8.4
-    * meson 1.12.1
+    * meson 1.13.1
     * mklibs 0.1.46
     * openssl 3.5.8
     * patchelf 0.14.5/0.19.1
@@ -276,6 +282,7 @@ Latest changes
     * HAProxy 2.6.33
     * htop 1.0.3/3.5.3
     * htpdate 2.0.2
+    * IGMPproxy 0.5
     * ImageMagick 7.1.0-62/7.1.2-31
     * iPerf3 3.3/3.21
     * Iptables 1.4.11.1/1.4.21/1.6.2/1.8.13

@@ -13,6 +13,10 @@ $(PKG)_TARGET_BINARY:=$($(PKG)_TARGET_DIR)/libffi.so.$($(PKG)_LIB_VERSION)
 
 $(PKG)_DEPENDS_ON += wget-host
 
+$(PKG)_CONFIGURE_PRE_CMDS += $(AUTORECONF)
+
+$(PKG)_CONFIGURE_ENV += $(if $(FREETZ_TARGET_UCLIBC_HAS_multiple_libs),ac_cv_search_pthread_atfork=-lpthread)
+
 $(PKG)_CONFIGURE_OPTIONS += --enable-shared
 $(PKG)_CONFIGURE_OPTIONS += --enable-static
 $(PKG)_CONFIGURE_OPTIONS += --disable-docs
