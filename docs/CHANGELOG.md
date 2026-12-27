@@ -103,6 +103,7 @@ Latest changes
     * 7510     8.51 - 5.4.213
     * 7530 ax  8.50 - 4.19.183
     * 7590     8.51 - 4.9.337
+    * 7590     8.55 - 4.9.337
     * 7690     8.50 - 5.4.213
     * 7690     8.55 - 5.4.302
     * Gateway  8.50 - 5.4.213
@@ -116,6 +117,7 @@ Latest changes
     * Various Fritzos 8.50 related fixes
 
   - Packages:
+    * 7-Zip 26.06
     * ACME.sh 3.1.8
     * Apache2 2.4.72
     * AutoFS 5.0.5/5.2.0
@@ -137,7 +139,7 @@ Latest changes
     * GnuTLS 3.7.11/3.8.13
     * HAProxy 2.6.35
     * htpdate 2.1.0
-    * ImageMagick 7.1.0-62/7.1.2-38
+    * ImageMagick 7.1.0-62/7.1.2-39
     * iPerf3 3.3/3.22.2
     * lsof 4.99.7
     * LAME 4.0

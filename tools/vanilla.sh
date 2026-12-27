@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-[ "$(echo $USER | sha256sum)" != "804d5ac72a104f79eb8b3d4f537ed05207b711f717f4378008486749473ba70f  -" ] && echo "You dont want this" && exit 1
+export LC_ALL=C
 DL_DIR="$HOME/.freetz-dl"
 GITDIR="$HOME/freetz-ng"
 TOOLS_DIR="$GITDIR/tools"
@@ -35,7 +35,9 @@ vanilla2avm() {
 # gets kerner version
 # $1: directory
 get_kernel_version() {
+	local RET=""
 	local DIR="${1:-.}"
+
 	local CFG="$(sed -n 's/.*KCONFIG_CONFIG = //p' $DIR/linux*/.kernelvariables 2>/dev/null)"
 	[ -n "$CFG" ] && CFG="$DIR/linux*/$CFG" || CFG="$DIR/linux*/.config"
 	grep -E 'Kernel Configuration|Linux kernel version' $CFG 2>/dev/null | grep -v '^$' | head -n1 | sed 's/x86//;s/arm64//' | sed 's/[^0-9\.]//g' | sed 's/^$/UNKNOWN/g'
@@ -90,10 +92,10 @@ cat > "$output" <<EOX
 This patch has been created from AVM's opensrc packages: https://osp.avm.de/
     diff -Naur --no-dereference org/linux-$org avm/linux* > this.patch
 
-$(for x in $(find avm/linux* -type d -empty        ); do echo "    #FREETZ# mkdir ${x#avm/linux*/}"               ; done)
-$(for x in $(find avm/linux* -type f -a -executable); do echo "    #FREETZ# chmod ${x#avm/linux*/}"               ; done)
-$(for x in $(find avm/linux* -type l               ); do echo "    #FREETZ# slink ${x#avm/linux*/} $(readlink $x)"; done)
-$(for x in $(find avm/linux* -type f -empty        ); do echo "    #FREETZ# touch ${x#avm/linux*/}"               ; done)
+$(for x in $(find avm/linux* -type d -empty         | sort); do echo "    #FREETZ# mkdir ${x#avm/linux*/}"               ; done)
+$(for x in $(find avm/linux* -type f -a -executable | sort); do echo "    #FREETZ# chmod ${x#avm/linux*/}"               ; done)
+$(for x in $(find avm/linux* -type l                | sort); do echo "    #FREETZ# slink ${x#avm/linux*/} $(readlink $x)"; done)
+$(for x in $(find avm/linux* -type f -empty         | sort); do echo "    #FREETZ# touch ${x#avm/linux*/}"               ; done)
 
 EOX
 	diff -Naur --no-dereference org/linux-$org avm/linux* >> "$output" 2>/dev/null
@@ -138,8 +140,8 @@ generate_vanilla() {
 		local file=${x##*/}
 		local OLD_HASH="$(sha256sum $DL_DIR/${file/$VERSION/$OLD_VER})"
 		local NEW_HASH="$(sha256sum $x)"
-		grep -q "${OLD_HASH%% *}" $GITDIR/config/mod/dl-kernel.in || echo "Not found: $file"
-		sed "s/${OLD_HASH%% *}/${NEW_HASH%% *}/" -i $GITDIR/config/mod/dl-kernel.in
+		grep -q "${OLD_HASH%% *}" $GITDIR/config/mod/dl-avmdiff.in || echo "Not found: $file"
+		sed "s/${OLD_HASH%% *}/${NEW_HASH%% *}/" -i $GITDIR/config/mod/dl-avmdiff.in
 	done
 }
 
@@ -161,7 +163,7 @@ cat <<'EOX'
         ~/freetz-ng/tools/vanilla.sh vanilla4avm "" "" "7590_08.50"  # generate avm-diff
         #
         ge ~/freetz-ng/docs/CHANGELOG.md  # AVM sources
-        ge ~/freetz-ng/config/mod/dl-kernel.in  # add hash
+        ge ~/freetz-ng/config/mod/dl-avmdiff.in  # add hash
         ls ~/vanilla/pak/avmdiff_*.patch.lzma  # upload file
         rm -rf ~/vanilla/  # cleanup vanilla.sh
         ge ~/freetz-ng/config/avm/source.in  # add avm-source
