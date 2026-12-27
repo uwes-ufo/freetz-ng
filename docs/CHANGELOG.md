@@ -75,6 +75,7 @@ Latest changes
     * cmake 4.5.2
     * gawk 5.4.2
     * kconfig 7.4
+    * kmod 34.3
     * lzma2 5.8.5
     * openssl 3.5.10
     * patchelf 0.14.5/0.19.3
@@ -129,7 +130,6 @@ Latest changes
     * Callmonitor: optional answering machine events and mail actions
     * Curl 8.12.1/8.24.0
     * Dropbear 2026.95
-    * kmod 34.3
     * Empty 0.6.23d
     * endlessh 1.1
     * Fastfetch 2.72
@@ -145,7 +145,7 @@ Latest changes
     * LAME 4.0
     * Lua 5.1.5/5.5.1
     * Mosquitto 2.0.23/2.1.4
-    * Nano 9.2/9.3
+    * Nano 9.2/9.4
     * Nmap 4.76/5.51/7.993
     * OpenSSH 9.3p2/10.6p2
     * OpenSSL 0.9.8zh/1.0.2u/1.1.1w/3.0.22/3.5.10
