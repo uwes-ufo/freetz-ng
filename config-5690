@@ -989,6 +989,12 @@ FREETZ_WGET=y
 # end of X
 
 #
+# 7
+#
+# FREETZ_PACKAGE_7ZIP is not set
+# end of 7
+
+#
 # ----------------------------------------
 #
 
