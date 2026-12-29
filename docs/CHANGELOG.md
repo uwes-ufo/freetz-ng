@@ -75,12 +75,15 @@ Latest changes
     * cmake 4.5.2
     * gawk 5.4.2
     * kconfig 7.4
-    * kmod 34.3
+    * kmod 34.4
     * lzma2 5.8.5
     * openssl 3.5.10
+    * patch 2.8.1
     * patchelf 0.14.5/0.19.3
+    * pseudo 1.9.13
     * python3 3.15.3
     * U-Boot 2026.10
+    * util-linux 2.42.4
 
   - AVM sources:
     * 600      8.51 - 4.4.271
@@ -159,7 +162,7 @@ Latest changes
     * ProxyChains-NG 4.18
     * Python3 3.15.3
     * rpcbind 1.3.1
-    * rsync 3.4.1/3.5.2
+    * rsync 3.4.1/3.5.3
     * Screen 4.9.1/5.0.4
     * ser2net 3.5.4/4.6.8
     * Siproxd 0.8.4
@@ -191,10 +194,13 @@ Latest changes
     * libconfuse 3.4
     * libdeflate 1.27
     * libffi 3.8.3
+    * libidn 1.44
     * libgcrypt 1.12.4
     * libgpg-error 1.61
+    * libmicrohttpd 1.0.1
     * libpcap 1.11.1
     * libpng 1.6.59
+    * libsrtp2 2.6.0
     * libtasn1 4.21.0
     * libyaml 0.2.7
     * libzip 1.12.1

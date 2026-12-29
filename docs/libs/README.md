@@ -170,7 +170,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
   * **[libid3tag (libid3tag.so) 0.16.3](libid3tag.md)<a id='libid3tag'></a>**<br>
     ID3 tag manipulation library
 
-  * **[libidn (libidn.so) 1.42](libidn.md)<a id='libidn'></a>**<br>
+  * **[libidn (libidn.so) 1.44](libidn.md)<a id='libidn'></a>**<br>
     GNU Libidn is a fully documented implementation of the Stringprep, Punycode and IDNA 2003 specifications. Libidn's purpose is to encode and decode internationalized domain names.
 
   * **[libmad (libmad.so) 0.15.1b](libmad.md)<a id='libmad'></a>**<br>
@@ -178,6 +178,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[libmaxminddb (libmaxminddb.so) 1.14.1](libmaxminddb.md)<a id='libmaxminddb'></a>**<br>
     C library for the MaxMind DB file format. You'll need an additional .mmdb file, put it on storage. Get it here: https://github.com/P3TERX/GeoLite.mmdb/
+
+  * **[libmicrohttpd (libmicrohttpd.so) 1.0.1](libmicrohttpd.md)<a id='libmicrohttpd'></a>**<br>
+    GNU libmicrohttpd is a small C library for embedding an HTTP server into an application. Built without HTTPS.
 
   * **[libmnl (libmnl.so) 1.0.4](libmnl.md)<a id='libmnl'></a>**<br>
     libmnl is a minimalistic user-space library oriented to Netlink developers. There are a lot of common tasks in parsing, validating, constructing of both the Netlink header and TLVs that are repetitive and easy to get wrong. This library aims to provide simple helpers that allows you to re-use code and to avoid re-inventing the wheel.
@@ -208,6 +211,9 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[libpng: PNG library (libpng.so) 1.6.59](libpng.md)<a id='libpng'></a>**<br>
     libpng is the official PNG reference library. It supports almost all PNG features, is extensible, and has been extensively tested for over 12 years. The home site for development versions (i.e., may be buggy or subject to change or include experimental features) is http://libpng.sourceforge.net/, and the place to go for questions about the library is the png-mng-implement mailing list.
+
+  * **[libsrtp2 (libsrtp2.so) 2.6.0](libsrtp2.md)<a id='libsrtp2'></a>**<br>
+    libSRTP 2.x, an implementation of the Secure Real-time Transport Protocol (SRTP, RFC 3711). Can be installed next to libsrtp 1.x, it uses its own name and headers.
 
   * **[libssh2 (libssh2.so) 1.11.1](libssh2.md)<a id='libssh2'></a>**<br>
     libssh2 is a client-side C library implementing the SSH2 protocol.

@@ -58,7 +58,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[kconfig 7.4](kconfig-host.md)<a id='kconfig-host'></a>**<br>
 
-  * **[kmod 34.3](kmod-host.md)<a id='kmod-host'></a>**<br>
+  * **[kmod 34.4](kmod-host.md)<a id='kmod-host'></a>**<br>
 
 ### L
 
@@ -102,13 +102,13 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[patchelf 0.14.5/0.19.3](patchelf-host.md)<a id='patchelf-host'></a>**<br>
 
-  * **[patch 2.8](patch-host.md)<a id='patch-host'></a>**<br>
+  * **[patch 2.8.1](patch-host.md)<a id='patch-host'></a>**<br>
 
   * **[pkgconf 3.0.7](pkgconf-host.md)<a id='pkgconf-host'></a>**<br>
 
   * **[prelink 20131005](prelink-host.md)<a id='prelink-host'></a>**<br>
 
-  * **[pseudo 1.9.11](pseudo-host.md)<a id='pseudo-host'></a>**<br>
+  * **[pseudo 1.9.13](pseudo-host.md)<a id='pseudo-host'></a>**<br>
 
   * **[python2 2.7.18](python2-host.md)<a id='python2-host'></a>**<br>
 
@@ -152,7 +152,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[tichksum 1.0](tichksum-host.md)<a id='tichksum-host'></a>**<br>
 
-  * **[tools 2026-12-19](tools-host.md)<a id='tools-host'></a>**<br>
+  * **[tools 2026-12-28](tools-host.md)<a id='tools-host'></a>**<br>
 
 ### U
 
@@ -160,7 +160,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[uimg 871930d](uimg-host.md)<a id='uimg-host'></a>**<br>
 
-  * **[util-linux 2.42.2](util-linux-host.md)<a id='util-linux-host'></a>**<br>
+  * **[util-linux 2.42.4](util-linux-host.md)<a id='util-linux-host'></a>**<br>
 
 ### W
 
