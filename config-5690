@@ -1406,6 +1406,7 @@ FREETZ_LIB_libvorbisfile=y
 # FREETZ_LIB_libldns is not set
 # FREETZ_LIB_libdnet is not set
 # FREETZ_LIB_libgsm is not set
+# FREETZ_LIB_libmicrohttpd is not set
 # FREETZ_LIB_libmnl is not set
 # FREETZ_LIB_libnet is not set
 # FREETZ_LIB_liboping is not set
@@ -1413,6 +1414,7 @@ FREETZ_LIB_libvorbisfile=y
 # FREETZ_LIB_libosipparser2 is not set
 # FREETZ_LIB_libpcap is not set
 FREETZ_LIB_libpcap_WITH_VERSION_CURRENT=y
+# FREETZ_LIB_libsrtp2 is not set
 # FREETZ_LIB_libtirpc is not set
 # FREETZ_LIB_libspandsp is not set
 # FREETZ_LIB_libsrtp is not set
