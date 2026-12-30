@@ -121,7 +121,7 @@ Latest changes
     * Various Fritzos 8.50 related fixes
 
   - Packages:
-    * 7-Zip 26.06
+    * 7-Zip 26.07
     * ACME.sh 3.1.8
     * Apache2 2.4.72
     * AutoFS 5.0.5/5.2.0
@@ -150,7 +150,7 @@ Latest changes
     * Mosquitto 2.0.23/2.1.4
     * Nano 9.2/9.4
     * Nmap 4.76/5.51/7.993
-    * OpenSSH 9.3p2/10.6p2
+    * OpenSSH 9.3p2/10.7p2
     * OpenSSL 0.9.8zh/1.0.2u/1.1.1w/3.0.22/3.5.10
     * OpenVPN 2.4.12/2.5.11/2.6.24/2.7.10
     * Patchelf 0.19.3
@@ -172,7 +172,7 @@ Latest changes
     * SQLite 3.40.1/3.55.0
     * Subversion 1.9.12/1.15.0
     * tcpdump 4.99.7
-    * tmux 3.8a
+    * tmux 3.8b
     * Tor 0.4.8.25/0.4.9.18
     * Transmission 3.00/4.1.5
     * uMurmur 0.2.20/0.6.0
@@ -188,7 +188,7 @@ Latest changes
     * expat 2.7.5/2.11.0
     * FreeType 2.15.0
     * fribidi 1.0.18
-    * gensio 3.0.5
+    * gensio 3.0.6
     * GLib2 2.32.4/2.90.3
     * harfbuzz 15.2.0
     * libconfuse 3.4
