@@ -71,17 +71,25 @@ Latest changes
     * ccache 4.14.4
 
   - Host tools:
+    * automake 1.20
     * ca-bundle 2026-11-05
     * cmake 4.5.2
+    * dos2unix 7.5.8
     * gawk 5.4.2
+    * genext2fs 1.7.3
     * kconfig 7.4
     * kmod 34.4
     * lzma2 5.8.5
+    * mklibs 0.1.47
     * openssl 3.5.10
     * patch 2.8.1
     * patchelf 0.14.5/0.19.3
+    * pkgconf 3.0.12
     * pseudo 1.9.13
     * python3 3.15.3
+    * python3-packaging 26.4
+    * python3-pip 26.3.1
+    * python3-setuptools 84.2.1
     * U-Boot 2026.10
     * util-linux 2.42.4
 

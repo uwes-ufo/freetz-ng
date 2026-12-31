@@ -6,7 +6,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[autoconf 2.73](autoconf-host.md)<a id='autoconf-host'></a>**<br>
 
-  * **[automake 1.19](automake-host.md)<a id='automake-host'></a>**<br>
+  * **[automake 1.20](automake-host.md)<a id='automake-host'></a>**<br>
 
   * **[avm-rle 1.0](avm-rle-host.md)<a id='avm-rle-host'></a>**<br>
 
@@ -26,7 +26,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
 ### D
 
-  * **[dos2unix 7.5.7](dos2unix-host.md)<a id='dos2unix-host'></a>**<br>
+  * **[dos2unix 7.5.8](dos2unix-host.md)<a id='dos2unix-host'></a>**<br>
 
   * **[dtc 1.8.1](dtc-host.md)<a id='dtc-host'></a>**<br>
 
@@ -48,7 +48,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[gawk 5.4.2](gawk-host.md)<a id='gawk-host'></a>**<br>
 
-  * **[genext2fs 1.6.3](genext2fs-host.md)<a id='genext2fs-host'></a>**<br>
+  * **[genext2fs 1.7.3](genext2fs-host.md)<a id='genext2fs-host'></a>**<br>
 
   * **[gmp 6.3.0](gmp-host.md)<a id='gmp-host'></a>**<br>
 
@@ -78,7 +78,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[meson 1.13.1](meson-host.md)<a id='meson-host'></a>**<br>
 
-  * **[mklibs 0.1.46](mklibs-host.md)<a id='mklibs-host'></a>**<br>
+  * **[mklibs 0.1.47](mklibs-host.md)<a id='mklibs-host'></a>**<br>
 
   * **[mpc 1.4.1](mpc-host.md)<a id='mpc-host'></a>**<br>
 
@@ -104,7 +104,7 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[patch 2.8.1](patch-host.md)<a id='patch-host'></a>**<br>
 
-  * **[pkgconf 3.0.7](pkgconf-host.md)<a id='pkgconf-host'></a>**<br>
+  * **[pkgconf 3.0.12](pkgconf-host.md)<a id='pkgconf-host'></a>**<br>
 
   * **[prelink 20131005](prelink-host.md)<a id='prelink-host'></a>**<br>
 
@@ -122,13 +122,13 @@ Index: [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H]
 
   * **[python3-jsonschema 4.26.0](python3-jsonschema-host.md)<a id='python3-jsonschema-host'></a>**<br>
 
-  * **[python3-packaging 26.3](python3-packaging-host.md)<a id='python3-packaging-host'></a>**<br>
+  * **[python3-packaging 26.4](python3-packaging-host.md)<a id='python3-packaging-host'></a>**<br>
 
-  * **[python3-pip 26.2.1](python3-pip-host.md)<a id='python3-pip-host'></a>**<br>
+  * **[python3-pip 26.3.1](python3-pip-host.md)<a id='python3-pip-host'></a>**<br>
 
   * **[python3-referencing 0.37.0](python3-referencing-host.md)<a id='python3-referencing-host'></a>**<br>
 
-  * **[python3-setuptools 84.0.0](python3-setuptools-host.md)<a id='python3-setuptools-host'></a>**<br>
+  * **[python3-setuptools 84.2.1](python3-setuptools-host.md)<a id='python3-setuptools-host'></a>**<br>
 
 ### S
 
